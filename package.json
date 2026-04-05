@@ -1,0 +1,16 @@
+{
+  "name": "hsr-astralbot",
+  "version": "1.0.0",
+  "description": "AstralBot — A Honkai: Star Rail Discord chatbot powered by Claude AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "discord.js": "^14.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
